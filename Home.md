@@ -3,7 +3,7 @@ Welcome to the Rexx wiki!
 >Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST Labs Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.        
 The extension is published under GNU LGPL v3 open source license
 
-***
+
 
 # Table of content
 - [Introduction](#introduction)
