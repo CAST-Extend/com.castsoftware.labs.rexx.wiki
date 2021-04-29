@@ -111,6 +111,10 @@ Once the Extension has been used in the CAST AIP analysis/snapshot process, thi
 
 The following objects will be displayed in CAST Enlighten.
 
+# <a name="objects"></a>
+
+List of custom objects
+
 * REXX FILE
 * REXX PROC
 * REXX FUNCTION
