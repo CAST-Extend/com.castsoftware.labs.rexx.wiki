@@ -114,7 +114,7 @@ The following objects will be displayed in CAST Enlighten.
 
 # <a name="objects"></a>
 
-# List of custom objects
+## List of custom objects
 
 * REXX FILE
 * REXX PROC
@@ -132,6 +132,7 @@ This translates to the following in CAST Enlighten: 
 | callLink        | Program/Proc/Function  | Proc/Function   |  Call to Procedure/Function |
 | accessReadLink        | Program/proc  | REXX File   |  Read REXX File |
 | accessWriteLink        | Program/proc  | REXX File   |  Write REXX File |
+| callLink        | JCL Step  | Rexx Program   |  JCL Step to Rexx Program. IKJEFT01,IRXJCL's are covered. |
 
 
 <a name="graphical"></a>
