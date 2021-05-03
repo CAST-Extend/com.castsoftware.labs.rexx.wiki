@@ -137,7 +137,7 @@ This translates to the following in CAST Enlighten: 
 
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
-![JCL DB2 Table](https://github.com/CAST-Extend/jcltosql/blob/master/jcltosql.JPG)
+![JCL DB2 Table](https://github.com/CAST-Extend/com.castsoftware.labs.rexx/blob/master/Full_Flow_JCL_Rexx_Capture.JPG?raw=true)
 
 
 <a name="rules"></a>
