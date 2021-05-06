@@ -28,6 +28,8 @@ The extension is published under GNU LGPL v3 open source license
 # Introduction 
 This is an extenstion for Mainframe Rexx Language.
 
+This extension is compatible with AIP Console.
+
 <a name="situation"></a>
 # In what situation should you install this extension?
 If your application contains Mainframe Rexx source code and you want to view these object types and their links with other objects, then you should install this extension.
