@@ -116,7 +116,11 @@ The following objects will be displayed in CAST Enlighten.
 
 ## List of custom objects
 
-* REXX FILE
+| Object Type       | Description     |  
+| ----------------|:----------------|
+| REXX FILE | Program/Proc/Function  | 
+
+* 
 * REXX PROC
 * REXX FUNCTION
 * EASY PROGRAM
