@@ -30,10 +30,12 @@ This is an extenstion for Mainframe Rexx Language.
 
 <a name="situation"></a>
 # In what situation should you install this extension?
-If your application contains Rexx source code and you want to view these object types and their links with other objects, then you should install this extension.
+If your application contains Mainframe Rexx source code and you want to view these object types and their links with other objects, then you should install this extension.
 
 Use Cases of Extension:
 - Function Point Counting
+- Application Discovery
+
 
 <a name="aipcompatibility"></a>
 # CAST AIP versions compatibility
@@ -41,7 +43,7 @@ Use Cases of Extension:
 This extension is compatible with all AIP versions from 8.3.0, and will be also in future versions.
 It relies on UA.    
 Furthermore, it has been tested with:    
-- CAST AIP 8.3.6  
+- CAST AIP 8.3.32  
 
 <a name="supporteddbms"></a>
 # Supported DBMS servers
