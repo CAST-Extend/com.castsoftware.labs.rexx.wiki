@@ -118,12 +118,11 @@ The following objects will be displayed in CAST Enlighten.
 
 | Object Type       | Description     |  
 | ----------------|:----------------|
-| REXX FILE | Program/Proc/Function  | 
-
-* 
-* REXX PROC
-* REXX FUNCTION
-* EASY PROGRAM
+| Rexx File | Files Used in the Rexx Programs  | 
+| Rexx Procedure | Rexx Procedure  | 
+| Rexx Function | Rexx Functions  | 
+| Rexx Program| Rexx Program  | 
+| Unknown REXX Program| Rexx Program executed in JCL Step whose source code is not available  | 
  
 This translates to the following in CAST Enlighten: 
 
@@ -141,7 +140,7 @@ This translates to the following in CAST Enlighten: 
 
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
-![JCL DB2 Table](https://github.com/CAST-Extend/com.castsoftware.labs.rexx/blob/master/Full_Flow_JCL_Rexx_Capture.JPG?raw=true)
+![JCL DB2 Table](https://github.com/CAST-Extend/com.castsoftware.labs.rexx/blob/master/full_flow.JPG)
 
 
 <a name="rules"></a>
