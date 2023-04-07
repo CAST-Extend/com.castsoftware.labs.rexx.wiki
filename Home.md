@@ -169,3 +169,6 @@ none
 
 ## Version 1.0.0 Release Notes
 * Initial version created by Cast Labs.
+
+## Version 1.0.1 Release Notes
+* Add DMT discoverer for *.rexx source files
