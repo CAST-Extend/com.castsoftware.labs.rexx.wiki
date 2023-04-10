@@ -172,3 +172,7 @@ none
 
 ## Version 1.0.1 Release Notes
 * Add DMT discoverer for *.rexx source files
+
+        <discoverer extensionId="com.castsoftware.labs.rexx" dmtId="rexxzosfilediscoverer"
+
+                    fileExtensions=".REXX;.rexx;" label="REXX"/>
