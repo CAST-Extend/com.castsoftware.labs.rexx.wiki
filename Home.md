@@ -180,3 +180,5 @@ Update Code-scanner-config.xml and restart console services.
                     fileExtensions=".REXX;.rexx;" label="REXX"/>
 ## Version 1.0.2 Release Notes
 * Fixed bug with JCL to rexx link
+## Version 1.0.3 Release Notes
+Fixed metamodel issue
