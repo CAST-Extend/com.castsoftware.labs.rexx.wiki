@@ -182,3 +182,5 @@ Update Code-scanner-config.xml and restart console services.
 * Fixed bug with JCL to rexx link
 ## Version 1.0.3 Release Notes
 Fixed metamodel issue
+## Version 1.0.4 Release Notes
+Updated discoverer extension version in nuspec.
