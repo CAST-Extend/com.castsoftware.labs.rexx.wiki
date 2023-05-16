@@ -184,3 +184,5 @@ Update Code-scanner-config.xml and restart console services.
 Fixed metamodel issue
 ## Version 1.0.4 Release Notes
 Updated discoverer extension version in nuspec.
+## Version 1.0.5 Release Notes
+Updated discoverer for a bug
