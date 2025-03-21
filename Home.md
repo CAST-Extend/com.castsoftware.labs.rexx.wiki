@@ -186,3 +186,6 @@ Fixed metamodel issue
 Updated discoverer extension version in nuspec.
 ## Version 1.0.5 Release Notes
 Updated discoverer for a bug
+
+## Version 1.0.6 Release Notes
+Added linux compatability
