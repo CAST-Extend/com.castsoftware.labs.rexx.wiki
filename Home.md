@@ -189,3 +189,6 @@ Updated discoverer for a bug
 
 ## Version 1.0.6 Release Notes
 Added linux compatability
+
+## Version 1.0.7 Release Notes
+Added inheritance of RexxProgram from CAST_Program
