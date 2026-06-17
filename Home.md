@@ -192,3 +192,6 @@ Added linux compatability
 
 ## Version 1.0.7 Release Notes
 Added inheritance of RexxProgram from CAST_Program
+
+## Version 1.0.8 Release Notes
+Simplified objects
