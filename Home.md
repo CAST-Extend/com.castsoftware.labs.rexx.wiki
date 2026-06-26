@@ -195,3 +195,6 @@ Added inheritance of RexxProgram from CAST_Program
 
 ## Version 1.0.8 Release Notes
 Simplified objects
+
+## Version 1.0.9 Release Notes
+fixed pre processor issue
